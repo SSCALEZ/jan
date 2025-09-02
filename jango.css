@@ -1,0 +1,10 @@
+table {
+    border-collapse: collapse;       
+    font-family: Arial, sans-serif;
+    color: rgba(252, 244, 244, 0.995);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-left: auto;
+    margin-right: auto;
+    font-style: red;
+    table-layout: center;
+}
